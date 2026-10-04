@@ -1,0 +1,48 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://sheepoftheday/contracts/archive-manifest.schema.json",
+  "title": "Sheep Archive Manifest",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["version", "generatedAt", "items"],
+  "properties": {
+    "version": {
+      "type": "integer",
+      "const": 1
+    },
+    "generatedAt": {
+      "type": "string",
+      "format": "date-time"
+    },
+    "items": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["date", "title", "imageUrl", "alt", "aiGenerated"],
+        "properties": {
+          "date": {
+            "type": "string",
+            "format": "date"
+          },
+          "title": {
+            "type": "string",
+            "minLength": 1
+          },
+          "imageUrl": {
+            "type": "string",
+            "minLength": 1
+          },
+          "alt": {
+            "type": "string",
+            "minLength": 1
+          },
+          "aiGenerated": {
+            "type": "boolean",
+            "const": true
+          }
+        }
+      }
+    }
+  }
+}

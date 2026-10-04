@@ -13,17 +13,18 @@
 - Added local sheep sample data.
 - Added featured sheep and archive display components.
 - Replaced the Vite starter styling with the first sheep gallery styling.
+- Defined shared JSON Schema contracts for current and archive manifests.
+- Added sample current and archive manifests.
 
 ## Current Checkpoint
 
-- Review the local sheep gallery in the browser.
-- Commit the completed local sheep gallery checkpoint.
+- Commit the shared manifest contract checkpoint.
 
 ## Next
 
-- Define the shared manifest and metadata contract.
-- Add sample JSON manifests that mirror the future S3 objects.
 - Add frontend loading, empty, and error states.
+- Read sample manifests from the contracts package instead of hard-coded TypeScript data.
+- Add schema validation tooling for contracts.
 
 ## Blocked
 
