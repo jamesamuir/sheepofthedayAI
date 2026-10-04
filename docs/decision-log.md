@@ -1,0 +1,29 @@
+# Decision Log
+
+## 2026-10-02
+
+| Decision | Choice | Reason |
+| --- | --- | --- |
+| AWS region | us-east-1 | Simple default for CloudFront, ACM, Lambda, and S3 work. |
+| DNS | Route 53 | Domain DNS is already managed in AWS. |
+| Package manager | pnpm | User preference. |
+| Frontend | Vue 3 + TypeScript + Vite | Small, fast static site with strong typing. |
+| Backend | Python scheduled Lambda | Good learning fit and no always-running server. |
+| Infrastructure | AWS CDK in TypeScript | Learnable IaC with the same language as frontend tooling. |
+| Public data pattern | Static S3 manifests via CloudFront | Cheaper and simpler than a public API for read-only content. |
+| Visual direction | Cozy storybook x weird internet artifact | Charming, small, slightly strange sheep gallery. |
+
+## 2026-10-04
+
+| Decision | Choice | Reason |
+| --- | --- | --- |
+| Local frontend data | TypeScript sample module | Lets us build the UI against a realistic shape before S3 manifests exist. |
+| Display components | `FeaturedSheep` and `ArchiveSheep` | Separates the current sheep and archive display while keeping state simple. |
+| Local placeholder image | Small static SVG in `public` | Keeps the repo lightweight and avoids committing bulky generated images before the provider pipeline exists. |
+
+## Open Decisions
+
+| Topic | Notes |
+| --- | --- |
+| Exact domain name | Still needs to be recorded. |
+| Image provider | Tentatively OpenAI behind a Python interface; final choice after provider checkpoint. |

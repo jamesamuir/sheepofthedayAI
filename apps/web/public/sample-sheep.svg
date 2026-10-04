@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" role="img" aria-labelledby="title desc">
+  <title id="title">Placeholder sheep illustration</title>
+  <desc id="desc">A temporary cozy sheep placeholder for local development.</desc>
+  <rect width="800" height="800" fill="#f8f0df"/>
+  <path d="M0 630 C140 560 260 690 410 620 C560 550 660 610 800 560 V800 H0 Z" fill="#2f6f73"/>
+  <circle cx="580" cy="150" r="70" fill="#d9a441"/>
+  <circle cx="400" cy="390" r="210" fill="#fffaf0"/>
+  <circle cx="300" cy="330" r="92" fill="#fffaf0"/>
+  <circle cx="500" cy="330" r="92" fill="#fffaf0"/>
+  <circle cx="255" cy="420" r="88" fill="#fffaf0"/>
+  <circle cx="545" cy="420" r="88" fill="#fffaf0"/>
+  <ellipse cx="400" cy="430" rx="138" ry="112" fill="#2f2a24"/>
+  <circle cx="350" cy="405" r="16" fill="#f7f1e4"/>
+  <circle cx="450" cy="405" r="16" fill="#f7f1e4"/>
+  <path d="M370 470 Q400 500 430 470" fill="none" stroke="#f7f1e4" stroke-width="12" stroke-linecap="round"/>
+  <path d="M220 570 Q400 705 580 570" fill="none" stroke="#9b4c30" stroke-width="34" stroke-linecap="round"/>
+  <path d="M258 240 L310 286 L250 300 Z" fill="#6c5a7c"/>
+  <path d="M542 240 L490 286 L550 300 Z" fill="#6c5a7c"/>
+</svg>
