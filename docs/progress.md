@@ -18,14 +18,16 @@
 - Committed the shared manifest contract checkpoint.
 - Loaded frontend sheep data from local manifest-shaped sample data.
 - Preserved the existing component data shape through the `sampleSheep.ts` adapter.
+- Installed Pinia for frontend state management.
+- Added a sheep gallery store for loading, empty, and error state.
+- Removed tracked `node_modules` metadata from Git.
 
 ## Current Checkpoint
 
-- Commit the frontend manifest adapter checkpoint.
+- Commit the Pinia sheep gallery store checkpoint.
 
 ## Next
 
-- Add frontend loading, empty, and error states.
 - Add schema validation tooling for contracts.
 - Replace local manifest constants with fetched CloudFront/S3 manifests later.
 

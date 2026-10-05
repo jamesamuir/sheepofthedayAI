@@ -192,6 +192,20 @@ img {
   gap: 6px;
 }
 
+.status-message {
+  max-width: 620px;
+  padding: 16px 18px;
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  color: var(--muted);
+  background: rgba(255, 250, 240, 0.82);
+}
+
+.status-message-error {
+  border-color: rgba(155, 76, 48, 0.5);
+  color: var(--rust);
+}
+
 @media (max-width: 760px) {
   .shell {
     width: min(100% - 24px, 1120px);

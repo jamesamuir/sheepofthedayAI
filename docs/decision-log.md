@@ -23,6 +23,7 @@
 | Manifest contracts | JSON Schema draft 2020-12 | Can be used by both TypeScript and Python instead of locking the contract to one language. |
 | Current manifest shape | Full current sheep metadata | Lets the frontend render today's sheep from one static file and lets the generator publish it last. |
 | Archive manifest shape | Smaller list of sheep summaries | Keeps the archive lightweight while preserving enough data for gallery cards. |
+| Frontend state | Pinia store | User requested Pinia; the store owns loading/error/gallery state while display components stay prop-based. |
 
 ## Open Decisions
 
