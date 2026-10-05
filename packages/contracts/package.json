@@ -12,7 +12,6 @@
     "ajv-formats": "^3.0.1"
   },
   "scripts": {
-    "validate": "node scripts/validate-samples.mjs",
-    "validate:contracts": "pnpm --filter @sheepoftheday/contracts validate"
+    "validate": "node scripts/validate-samples.mjs"
   }
 }

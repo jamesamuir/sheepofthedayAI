@@ -21,15 +21,17 @@
 - Installed Pinia for frontend state management.
 - Added a sheep gallery store for loading, empty, and error state.
 - Removed tracked `node_modules` metadata from Git.
+- Added JSON Schema validation tooling for contract samples.
+- Verified current and archive sample manifests against their schemas.
 
 ## Current Checkpoint
 
-- Commit the Pinia sheep gallery store checkpoint.
+- Commit the root contract validation helper script.
 
 ## Next
 
-- Add schema validation tooling for contracts.
 - Replace local manifest constants with fetched CloudFront/S3 manifests later.
+- Start the Python generator package with trait selection and prompt building.
 
 ## Blocked
 
