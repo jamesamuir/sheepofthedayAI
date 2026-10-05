@@ -15,16 +15,19 @@
 - Replaced the Vite starter styling with the first sheep gallery styling.
 - Defined shared JSON Schema contracts for current and archive manifests.
 - Added sample current and archive manifests.
+- Committed the shared manifest contract checkpoint.
+- Loaded frontend sheep data from local manifest-shaped sample data.
+- Preserved the existing component data shape through the `sampleSheep.ts` adapter.
 
 ## Current Checkpoint
 
-- Commit the shared manifest contract checkpoint.
+- Commit the frontend manifest adapter checkpoint.
 
 ## Next
 
 - Add frontend loading, empty, and error states.
-- Read sample manifests from the contracts package instead of hard-coded TypeScript data.
 - Add schema validation tooling for contracts.
+- Replace local manifest constants with fetched CloudFront/S3 manifests later.
 
 ## Blocked
 
