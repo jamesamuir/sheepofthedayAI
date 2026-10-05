@@ -26,15 +26,18 @@
 - Created the Python generator package foundation.
 - Added Eastern-time publication date handling.
 - Added initial date tests for timezone conversion and naive datetime rejection.
+- Expanded the structured sheep trait catalog.
+- Added deterministic trait selection tests.
+- Added safe, bounded image prompt construction and tests.
 
 ## Current Checkpoint
 
-- Commit the Python generator date foundation.
+- Commit the sheep trait and prompt builder checkpoint.
 
 ## Next
 
-- Add structured sheep trait selection.
-- Add safe prompt construction.
+- Add manifest metadata construction in Python.
+- Add mocked image-provider interface.
 - Replace local manifest constants with fetched CloudFront/S3 manifests later.
 
 ## Blocked
