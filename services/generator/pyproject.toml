@@ -1,0 +1,20 @@
+[project]
+name = "sheep-generator"
+version = "0.0.0"
+requires-python = ">=3.11"
+dependencies = [
+  "tzdata>=2025.2"
+]
+
+[project.optional-dependencies]
+dev = [
+  "pytest>=8.0.0",
+  "ruff>=0.8.0"
+]
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+
+[tool.ruff]
+line-length = 100
+target-version = "py311"

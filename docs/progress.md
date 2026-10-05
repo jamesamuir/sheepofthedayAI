@@ -23,15 +23,19 @@
 - Removed tracked `node_modules` metadata from Git.
 - Added JSON Schema validation tooling for contract samples.
 - Verified current and archive sample manifests against their schemas.
+- Created the Python generator package foundation.
+- Added Eastern-time publication date handling.
+- Added initial date tests for timezone conversion and naive datetime rejection.
 
 ## Current Checkpoint
 
-- Commit the root contract validation helper script.
+- Commit the Python generator date foundation.
 
 ## Next
 
+- Add structured sheep trait selection.
+- Add safe prompt construction.
 - Replace local manifest constants with fetched CloudFront/S3 manifests later.
-- Start the Python generator package with trait selection and prompt building.
 
 ## Blocked
 

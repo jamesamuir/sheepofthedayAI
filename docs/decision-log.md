@@ -26,6 +26,13 @@
 | Frontend state | Pinia store | User requested Pinia; the store owns loading/error/gallery state while display components stay prop-based. |
 | Contract validation | Ajv in the contracts package | Makes JSON Schema checks executable from the Node workspace before Python generation exists. |
 
+## 2026-10-05
+
+| Decision | Choice | Reason |
+| --- | --- | --- |
+| Generator Python version | Python 3.11+ | Matches the local installed toolchain and remains suitable for AWS Lambda. |
+| Timezone data | `tzdata` package dependency | Ensures `zoneinfo.ZoneInfo("America/New_York")` works reliably on Windows and Lambda-like environments. |
+
 ## Open Decisions
 
 | Topic | Notes |
