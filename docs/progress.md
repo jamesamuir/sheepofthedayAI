@@ -29,14 +29,15 @@
 - Expanded the structured sheep trait catalog.
 - Added deterministic trait selection tests.
 - Added safe, bounded image prompt construction and tests.
+- Added Python manifest metadata builders for current and archive entries.
+- Added manifest metadata tests for UTC timestamps and contract shape.
 
 ## Current Checkpoint
 
-- Commit the sheep trait and prompt builder checkpoint.
+- Commit the Python manifest metadata builder checkpoint.
 
 ## Next
 
-- Add manifest metadata construction in Python.
 - Add mocked image-provider interface.
 - Replace local manifest constants with fetched CloudFront/S3 manifests later.
 
