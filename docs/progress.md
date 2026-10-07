@@ -31,14 +31,15 @@
 - Added safe, bounded image prompt construction and tests.
 - Added Python manifest metadata builders for current and archive entries.
 - Added manifest metadata tests for UTC timestamps and contract shape.
+- Added mocked image-provider interface and tests.
 
 ## Current Checkpoint
 
-- Commit the Python manifest metadata builder checkpoint.
+- Commit the mocked image-provider interface checkpoint.
 
 ## Next
 
-- Add mocked image-provider interface.
+- Add a local generation orchestration function using dates, traits, prompts, and the mock provider.
 - Replace local manifest constants with fetched CloudFront/S3 manifests later.
 
 ## Blocked
