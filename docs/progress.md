@@ -32,14 +32,16 @@
 - Added Python manifest metadata builders for current and archive entries.
 - Added manifest metadata tests for UTC timestamps and contract shape.
 - Added mocked image-provider interface and tests.
+- Added local generation orchestration using dates, traits, prompts, manifests, and the mock provider.
+- Added orchestration tests for complete output and same-date determinism.
 
 ## Current Checkpoint
 
-- Commit the mocked image-provider interface checkpoint.
+- Commit the local generation orchestration checkpoint.
 
 ## Next
 
-- Add a local generation orchestration function using dates, traits, prompts, and the mock provider.
+- Add idempotency planning and local artifact key generation.
 - Replace local manifest constants with fetched CloudFront/S3 manifests later.
 
 ## Blocked
