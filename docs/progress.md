@@ -34,14 +34,16 @@
 - Added mocked image-provider interface and tests.
 - Added local generation orchestration using dates, traits, prompts, manifests, and the mock provider.
 - Added orchestration tests for complete output and same-date determinism.
+- Added deterministic artifact key generation for images, manifests, metadata, and idempotency markers.
+- Added artifact key tests for date partitioning and extension normalization.
 
 ## Current Checkpoint
 
-- Commit the local generation orchestration checkpoint.
+- Commit the artifact key generation checkpoint.
 
 ## Next
 
-- Add idempotency planning and local artifact key generation.
+- Add local publication plan assembly using generated artifact keys.
 - Replace local manifest constants with fetched CloudFront/S3 manifests later.
 
 ## Blocked

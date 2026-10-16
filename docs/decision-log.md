@@ -32,6 +32,7 @@
 | --- | --- | --- |
 | Generator Python version | Python 3.11+ | Matches the local installed toolchain and remains suitable for AWS Lambda. |
 | Timezone data | `tzdata` package dependency | Ensures `zoneinfo.ZoneInfo("America/New_York")` works reliably on Windows and Lambda-like environments. |
+| Artifact keys | Date-partitioned immutable images plus stable manifest keys | Retries for the same date target predictable objects, while the frontend can always read fixed manifest paths. |
 
 ## Open Decisions
 
