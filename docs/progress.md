@@ -36,14 +36,16 @@
 - Added orchestration tests for complete output and same-date determinism.
 - Added deterministic artifact key generation for images, manifests, metadata, and idempotency markers.
 - Added artifact key tests for date partitioning and extension normalization.
+- Added local publication plan assembly in the generator.
+- Added publication plan tests for safe ordering, image bytes, JSON bytes, and current-manifest ordering.
 
 ## Current Checkpoint
 
-- Commit the artifact key generation checkpoint.
+- Commit the local publication plan checkpoint.
 
 ## Next
 
-- Add local publication plan assembly using generated artifact keys.
+- Add a local filesystem publisher for dry-run artifact output.
 - Replace local manifest constants with fetched CloudFront/S3 manifests later.
 
 ## Blocked
