@@ -38,14 +38,16 @@
 - Added artifact key tests for date partitioning and extension normalization.
 - Added local publication plan assembly in the generator.
 - Added publication plan tests for safe ordering, image bytes, JSON bytes, and current-manifest ordering.
+- Added local filesystem publication dry run.
+- Added local publish tests for artifact count, nested files, image bytes, and JSON manifests.
 
 ## Current Checkpoint
 
-- Commit the local publication plan checkpoint.
+- Commit the local publication dry-run checkpoint.
 
 ## Next
 
-- Add a local filesystem publisher for dry-run artifact output.
+- Add a CLI entry point for running local generation dry runs.
 - Replace local manifest constants with fetched CloudFront/S3 manifests later.
 
 ## Blocked
