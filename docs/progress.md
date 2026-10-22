@@ -40,14 +40,16 @@
 - Added publication plan tests for safe ordering, image bytes, JSON bytes, and current-manifest ordering.
 - Added local filesystem publication dry run.
 - Added local publish tests for artifact count, nested files, image bytes, and JSON manifests.
+- Added a local generator CLI entry point.
+- Verified `sheep-generate` writes dry-run artifacts to `.local-output`.
 
 ## Current Checkpoint
 
-- Commit the local publication dry-run checkpoint.
+- Commit the local generator CLI checkpoint.
 
 ## Next
 
-- Add a CLI entry point for running local generation dry runs.
+- Add frontend local-manifest loading from generated dry-run output.
 - Replace local manifest constants with fetched CloudFront/S3 manifests later.
 
 ## Blocked
