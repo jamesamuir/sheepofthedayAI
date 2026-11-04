@@ -1,5 +1,5 @@
 <script lang="ts" setup>
-import type { Sheep } from '../data/sampleSheep'
+import type { Sheep } from '../models/sheep'
 
 defineProps<{
   sheep: Sheep[]

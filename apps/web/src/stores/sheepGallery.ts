@@ -1,6 +1,6 @@
 import { defineStore } from 'pinia'
-import { loadSheepGallery } from '../data/loadSheepGallery'
-import type { Sheep } from '../data/sampleSheep'
+import { loadSheepGallery } from '../data/loadManifestGallery'
+import type { Sheep } from "../models/sheep"
 
 type SheepGalleryState = {
   today: Sheep | null

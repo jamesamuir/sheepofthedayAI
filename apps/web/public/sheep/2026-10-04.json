@@ -1,0 +1,22 @@
+{
+  "aiGenerated": true,
+  "alt": "AI-generated image of a sheep in a overgrown castle courtyard.",
+  "createdAt": "2026-10-05T00:00:00Z",
+  "date": "2026-10-04",
+  "imageUrl": "/images/2026-10-04.png",
+  "provider": {
+    "model": "mock-image-v1",
+    "name": "mock"
+  },
+  "title": "Sheep of 2026-10-04",
+  "traits": {
+    "accessory": "small wooden ladder",
+    "activity": "translating birdsong into diagrams",
+    "art_style": "hand-painted ceramic tile style",
+    "clothing": "knitted scarf",
+    "color_palette": "heather violet, peat brown, cream, storm blue",
+    "mood": "absurdly dignified",
+    "setting": "overgrown castle courtyard",
+    "weather": "pale winter sunlight"
+  }
+}

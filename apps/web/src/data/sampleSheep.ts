@@ -1,14 +1,5 @@
 import { archiveManifest, currentManifest } from './sampleManifests'
-
-export type Sheep = {
-  date: string
-  title: string
-  imageUrl: string
-  alt: string
-  traits: string[]
-  aiGenerated: true
-}
-
+import type {Sheep} from "../models/sheep"
 export const todaySheep: Sheep = {
   date: currentManifest.sheep.date,
   title: currentManifest.sheep.title,
