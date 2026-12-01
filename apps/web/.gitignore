@@ -12,6 +12,12 @@ dist
 dist-ssr
 *.local
 
+# Local service-generated sheep artifacts
+public/images/sheep/
+public/locks/
+public/manifests/
+public/sheep/
+
 # Editor directories and files
 .vscode/*
 !.vscode/extensions.json

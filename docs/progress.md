@@ -42,15 +42,19 @@
 - Added local publish tests for artifact count, nested files, image bytes, and JSON manifests.
 - Added a local generator CLI entry point.
 - Verified `sheep-generate` writes dry-run artifacts to `.local-output`.
+- Added frontend loading from static manifest files.
+- Verified the frontend manifest-loading build with `pnpm --filter ./apps/web build`.
 
 ## Current Checkpoint
 
-- Commit the local generator CLI checkpoint.
+- Keep service-generated sheep artifacts isolated from app-owned public assets.
 
 ## Next
 
-- Add frontend local-manifest loading from generated dry-run output.
-- Replace local manifest constants with fetched CloudFront/S3 manifests later.
+- Regenerate local dry-run output and confirm the frontend can load the generated manifests and images.
+- Add an AI image provider behind the existing generator provider interface.
+- Add S3 publication after local publishing is stable.
+- Replace local static manifest hosting with CloudFront/S3 manifests later.
 
 ## Blocked
 

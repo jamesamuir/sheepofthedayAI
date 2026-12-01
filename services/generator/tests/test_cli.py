@@ -25,7 +25,7 @@ def test_run_local_generation_writes_expected_files(tmp_path: Path) -> None:
 
     run_local_generation(output_dir, now)
 
-    assert (output_dir / "images/2026/10/04/sheep.png").exists()
+    assert (output_dir / "images/sheep/2026-10-04.png").exists()
     assert (output_dir / "manifests/current.json").exists()
     assert (output_dir / "manifests/archive.json").exists()
 

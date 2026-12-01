@@ -21,7 +21,7 @@ def artifact_keys(publication_date: date, image_extension: str = "png") -> Artif
     day = f"{publication_date:%d}"
 
     return ArtifactKeys(
-        image=f"images/{year}/{month}/{day}/sheep.{image_extension}",
+        image=f"images/sheep/{year}-{month}-{day}.{image_extension}",
         sheep_metadata=f"sheep/{date_text}.json",
         current_manifest="manifests/current.json",
         archive_manifest="manifests/archive.json",

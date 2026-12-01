@@ -41,3 +41,7 @@ def main() -> None:
 
     for path in written_paths:
         print(path)
+
+
+if __name__ == "__main__":
+    main()

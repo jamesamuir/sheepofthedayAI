@@ -13,8 +13,10 @@ def test_generate_daily_sheep_builds_complete_result() -> None:
     assert result.image.provider_name == "mock"
     assert "AI-generated image" in result.prompt
     assert result.current_manifest["publicationDate"] == "2026-10-04"
+    assert result.current_manifest["sheep"]["imageUrl"] == "/images/sheep/2026-10-04.png"
     assert result.current_manifest["sheep"]["provider"]["name"] == "mock"
     assert result.archive_item["date"] == "2026-10-04"
+    assert result.archive_item["imageUrl"] == "/images/sheep/2026-10-04.png"
 
 
 def test_generate_daily_sheep_is_deterministic_for_same_date() -> None:

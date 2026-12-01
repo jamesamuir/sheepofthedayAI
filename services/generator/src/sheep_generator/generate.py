@@ -27,7 +27,7 @@ def generate_daily_sheep(now: datetime, provider: ImageProvider) -> DailyGenerat
     sheep = GeneratedSheep(
         publication_date=pub_date,
         title=f"Sheep of {pub_date.isoformat()}",
-        image_url=f"/images/{pub_date.isoformat()}.png",
+        image_url=f"/images/sheep/{pub_date.isoformat()}.png",
         alt=f"AI-generated image of a sheep in a {traits.setting}.",
         traits=traits,
         prompt=prompt,
