@@ -44,17 +44,21 @@
 - Verified `sheep-generate` writes dry-run artifacts to `.local-output`.
 - Added frontend loading from static manifest files.
 - Verified the frontend manifest-loading build with `pnpm --filter ./apps/web build`.
+- Scaffolded the AWS CDK TypeScript infrastructure package.
+- Pointed CDK at the sheep-specific static site stack entry point.
+- Added a private S3 site bucket with public access blocked, S3-managed encryption, and HTTPS-only access.
+- Verified the CDK stack synthesizes with `pnpm cdk synth`.
 
 ## Current Checkpoint
 
-- Keep service-generated sheep artifacts isolated from app-owned public assets.
+- Add CloudFront in front of the private S3 site bucket.
 
 ## Next
 
-- Regenerate local dry-run output and confirm the frontend can load the generated manifests and images.
-- Add an AI image provider behind the existing generator provider interface.
-- Add S3 publication after local publishing is stable.
-- Replace local static manifest hosting with CloudFront/S3 manifests later.
+- Grant CloudFront read access to the private S3 bucket.
+- Deploy the Vue build artifacts to the site bucket.
+- Add generated sheep artifact publication to S3 after static hosting is stable.
+- Add an AI image provider behind the existing generator provider interface after the mock AWS path works.
 
 ## Blocked
 
