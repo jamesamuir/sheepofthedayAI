@@ -1,3 +1,4 @@
+from base64 import b64decode
 from dataclasses import dataclass
 from typing import Protocol
 
@@ -18,13 +19,18 @@ class ImageProvider(Protocol):
         ...
 
 
+MOCK_PNG_BYTES = b64decode(
+    "iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAIAAACQd1PeAAAADElEQVR42mP8z8AAAAMBAQDJ/pLvAAAAAElFTkSuQmCC"
+)
+
+
 class MockImageProvider:
     def generate(self, prompt: str) -> GeneratedImage:
         if not prompt.strip():
             raise ValueError("prompt must not be empty")
 
         return GeneratedImage(
-            content=b"mock image bytes",
+            content=MOCK_PNG_BYTES,
             content_type="image/png",
             provider_name="mock",
             model="mock-image-v1",

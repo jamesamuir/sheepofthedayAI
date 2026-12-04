@@ -7,7 +7,7 @@ def test_mock_image_provider_returns_image_metadata() -> None:
     provider = MockImageProvider()
     image = provider.generate("a cozy sheep")
 
-    assert image.content == b"mock image bytes"
+    assert image.content.startswith(b"\x89PNG\r\n\x1a\n")
     assert image.content_type == "image/png"
     assert image.provider_name == "mock"
     assert image.model == "mock-image-v1"
