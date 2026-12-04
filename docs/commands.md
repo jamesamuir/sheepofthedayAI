@@ -12,3 +12,6 @@ Copy-Item -Recurse -Force services/generator/.local-output/* apps/web/public/
 
 ## Move locally generated sheep to vue public for testing
 Copy-Item -Recurse -Force services/generator/.local-output/* apps/web/public/
+
+## Run from the /infra directory to overcome folder rewrite errors on CDK synth
+pnpm cdk synth --output ../.cdk.out

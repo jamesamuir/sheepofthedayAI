@@ -1,5 +1,6 @@
 {
   "app": "npx tsc && npx tsx bin/sheep-infra.ts",
+  "output": "../.cdk.out",
   "watch": {
     "include": [
       "**"
