@@ -13,16 +13,16 @@ class GeneratedImage:
     height: int
 
 
-class ImageProvider(Protocol):
-    def generate(self, prompt: str) -> GeneratedImage:
-        """Generate an image for a safe, bounded prompt."""
-        ...
 
-
+    
 MOCK_PNG_BYTES = b64decode(
     "iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAIAAACQd1PeAAAADElEQVR42mP8z8AAAAMBAQDJ/pLvAAAAAElFTkSuQmCC"
 )
 
+class ImageProvider(Protocol):
+    def generate(self, prompt: str) -> GeneratedImage:
+        """Generate an image for a safe, bounded prompt."""
+        ...
 
 class MockImageProvider:
     def generate(self, prompt: str) -> GeneratedImage:
@@ -37,3 +37,4 @@ class MockImageProvider:
             width=1024,
             height=1024,
         )
+
