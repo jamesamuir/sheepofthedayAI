@@ -5,7 +5,7 @@ from pathlib import Path
 
 import pytest
 
-from sheep_generator.cli import parse_datetime, run_local_generation
+from sheep_generator.cli import build_parser, parse_datetime, run_local_generation
 
 
 def test_parse_datetime_accepts_z_timezone() -> None:
@@ -31,3 +31,46 @@ def test_run_local_generation_writes_expected_files(tmp_path: Path) -> None:
 
     current = json.loads((output_dir / "manifests/current.json").read_text())
     assert current["publicationDate"] == "2026-10-04"
+
+def test_parser_defaults_provider_to_mock(tmp_path: Path) -> None:
+    parser = build_parser()
+    args = parser.parse_args([
+        "--output-dir",
+        str(tmp_path)
+    ])
+    assert args.provider == "mock"
+
+def test_parser_accepts_mock_provider(tmp_path: Path) -> None:
+    parser = build_parser()
+
+    args = parser.parse_args([
+        "--output-dir",
+        str(tmp_path),
+        "--provider",
+        "mock",
+    ])
+
+    assert args.provider == "mock"
+
+def test_parser_accepts_bedrock_provider(tmp_path: Path) -> None:
+    parser = build_parser()
+
+    args = parser.parse_args([
+        "--output-dir",
+        str(tmp_path),
+        "--provider",
+        "bedrock-nova-canvas",
+    ])
+
+    assert args.provider == "bedrock-nova-canvas"
+
+def test_parser_rejects_unknown_provider(tmp_path: Path ) -> None:
+    parser = build_parser()
+
+    with pytest.raises(SystemExit):
+        parser.parse_args([
+            "--output-dir",
+            str(tmp_path),
+            "--provider",
+            "hotdog"
+        ])

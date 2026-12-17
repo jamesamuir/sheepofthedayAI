@@ -28,6 +28,9 @@ pnpm cdk bootstrap
 ## CDK diff
 pnpm cdk diff
 
+## Ruff check fix 
+python -m ruff check . --fix
+
 
 
 
