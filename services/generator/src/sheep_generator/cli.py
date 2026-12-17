@@ -14,8 +14,8 @@ from sheep_generator.publication import build_publication_plan
 def create_bedrock_client(provider_name: str) -> object:
     client = None
 
-    if (provider_name == "bedrock-nova-canvas"):
-        client = boto3.client("bedrock-runtime", region_name="us-east-1")
+    if (provider_name == "bedrock-stable-image"):
+        client = boto3.client("bedrock-runtime", region_name="us-west-2")
         return client
 
     return None
@@ -33,7 +33,7 @@ def build_parser() -> argparse.ArgumentParser:
     parser = argparse.ArgumentParser()
     parser.add_argument("--output-dir", type=Path, required=True)
     parser.add_argument("--now", type=parse_datetime)
-    parser.add_argument("--provider", choices=["mock", "bedrock-nova-canvas"], default="mock")
+    parser.add_argument("--provider", choices=["mock", "bedrock-stable-image"], default="mock")
     return parser
 
 

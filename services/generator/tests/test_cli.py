@@ -59,10 +59,10 @@ def test_parser_accepts_bedrock_provider(tmp_path: Path) -> None:
         "--output-dir",
         str(tmp_path),
         "--provider",
-        "bedrock-nova-canvas",
+        "bedrock-stable-image",
     ])
 
-    assert args.provider == "bedrock-nova-canvas"
+    assert args.provider == "bedrock-stable-image"
 
 def test_parser_rejects_unknown_provider(tmp_path: Path ) -> None:
     parser = build_parser()

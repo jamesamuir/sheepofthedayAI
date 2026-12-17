@@ -4,11 +4,11 @@ from typing import Any
 
 import pytest
 
-from sheep_generator.bedrock.nova_canvas_provider import BedrockNovaCanvasProvider
+from sheep_generator.bedrock.stable_image_provider import BedrockStableImageProvider
 
 MOCK_IMAGE = "iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAADUlEQVR42mNk+M9QDwADhgGAWjR9awAAAABJRU5ErkJggg=="
 
-class MockNovaBedRockClient:
+class MockStableImageClient:
 
     def __init__(self, images: list[str] | None = None) -> None:
         self.model_id = None
@@ -31,35 +31,36 @@ class MockNovaBedRockClient:
 
 
 def test_bedrock_image_provider_returns_image_metadata() -> None: 
-    client = MockNovaBedRockClient()
-    provider = BedrockNovaCanvasProvider(client)
+    client = MockStableImageClient()
+    provider = BedrockStableImageProvider(client)
     image = provider.generate("a cozy sheep")
 
     assert image.content.startswith(b"\x89PNG\r\n\x1a\n")
     assert image.content_type == "image/png"
     assert image.provider_name == "amazon-bedrock"
-    assert image.model == "amazon.nova-canvas-v1:0"
+    assert image.model == "stability.stable-image-core-v1:1"
     assert image.width == 1024
     assert image.height == 1024
 
     request = json.loads(client.body)
 
-    assert client.model_id == "amazon.nova-canvas-v1:0"
-    assert request["taskType"] == "TEXT_IMAGE"
-    assert request["textToImageParams"]["text"] == "a cozy sheep"
+    assert client.model_id == "stability.stable-image-core-v1:1"
+    assert request["prompt"] == "a cozy sheep"
+    assert request["aspect_ratio"] == "1:1"
+    assert request["output_format"] == "png"
 
 
 
 def test_mock_provider_rejects_empty_prompt() -> None:
-    client = MockNovaBedRockClient()
-    provider = BedrockNovaCanvasProvider(client)
+    client = MockStableImageClient()
+    provider = BedrockStableImageProvider(client)
 
     with pytest.raises(ValueError, match="prompt must not be empty"):
         provider.generate('                 ')
 
 def test_bedrock_image_provider_rejects_response_without_images() -> None:
-    client = MockNovaBedRockClient(images=[])
-    provider = BedrockNovaCanvasProvider(client)
+    client = MockStableImageClient(images=[])
+    provider = BedrockStableImageProvider(client)
 
     with pytest.raises(ValueError, match="no images"):
         provider.generate("a cozy sheep")
