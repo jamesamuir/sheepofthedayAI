@@ -31,6 +31,9 @@ pnpm cdk diff
 ## Ruff check fix 
 python -m ruff check . --fix
 
+## PIP Install
+python -m pip install -e ".[dev]"
+
 
 
 

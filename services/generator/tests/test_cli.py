@@ -52,17 +52,17 @@ def test_parser_accepts_mock_provider(tmp_path: Path) -> None:
 
     assert args.provider == "mock"
 
-def test_parser_accepts_bedrock_provider(tmp_path: Path) -> None:
+def test_parser_accepts_flux_klein_provider(tmp_path: Path) -> None:
     parser = build_parser()
 
     args = parser.parse_args([
         "--output-dir",
         str(tmp_path),
         "--provider",
-        "bedrock-stable-image",
+        "flux-klein",
     ])
 
-    assert args.provider == "bedrock-stable-image"
+    assert args.provider == "flux-klein"
 
 def test_parser_rejects_unknown_provider(tmp_path: Path ) -> None:
     parser = build_parser()
