@@ -26,5 +26,6 @@ def test_build_image_prompt_contains_traits() -> None:
 
     assert "moonlit meadow" in prompt
     assert "brass lantern" in prompt
+    assert "no hands, no arms" in prompt
     assert "no text" in prompt
     assert len(prompt) <= 900
